@@ -1,6 +1,6 @@
 {
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.lifeOS/os/base/config/statusline.sh"
+    "command": "bash ~/.lifeOS/layers/base/config/statusline.sh"
   }
 }
