@@ -9,6 +9,14 @@
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
       "computedHash": "b78689833404148c769077355e12dbe5ad996a158a1e21e58ddf169e439d9d8c"
     },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "ref": "v1.3.2",
+      "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8"
+    },
     "grilling": {
       "source": "mattpocock/skills",
       "ref": "v1.3.2",
