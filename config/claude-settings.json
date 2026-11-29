@@ -17,6 +17,6 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.lifeOS/layers/base/config/statusline.sh"
+    "command": "bash ~/.tackOS/layers/base/config/statusline.sh"
   }
 }
