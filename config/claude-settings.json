@@ -1,5 +1,20 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "Bash(git fetch:*)",
+      "Bash(git ls-tree:*)",
+      "Bash(git mv:*)",
+      "Bash(gh issue view:*)",
+      "Bash(wc:*)",
+      "Bash(shasum:*)",
+      "Bash(true)"
+    ]
+  },
   "statusLine": {
     "type": "command",
     "command": "bash ~/.lifeOS/layers/base/config/statusline.sh"
