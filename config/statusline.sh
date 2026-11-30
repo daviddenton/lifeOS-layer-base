@@ -23,6 +23,12 @@ user=$(whoami)
 host=$(hostname -s)
 parts="${user}@${host}"
 
+# The Active Loadout: what new sessions are wired to.
+loadout=$(cat "$HOME/.tackOS/loadouts/active" 2>/dev/null)
+if [ -n "$loadout" ]; then
+  parts="${parts} {${loadout}}"
+fi
+
 parts="${parts} ${display_dir}"
 
 if [ -n "$branch" ]; then
