@@ -17,6 +17,6 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.tackOS/layers/base/config/statusline.sh"
+    "command": "bash ~/.tackOS/layers/base/agents/claude/statusline.sh"
   }
 }
