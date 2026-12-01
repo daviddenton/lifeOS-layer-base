@@ -29,6 +29,11 @@ if [ -n "$loadout" ]; then
   parts="${parts} {${loadout}}"
 fi
 
+# When the recap and the Retro last ran, as month-day: each file starts with an ISO date.
+recap=$(head -c 10 "$HOME/.tackOS/recapped" 2>/dev/null | cut -c6-)
+retro=$(head -c 10 "$HOME/.tackOS/retro-since" 2>/dev/null | cut -c6-)
+parts="${parts} recap ${recap:-never} · retro ${retro:-never}"
+
 parts="${parts} ${display_dir}"
 
 if [ -n "$branch" ]; then
