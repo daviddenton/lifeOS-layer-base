@@ -13,3 +13,5 @@ When your work finishes a ticket, close it in the same change: set its status, a
 ## Prose style
 
 Write prose that people read (reports, docs, commit messages, explanations) in ASD-STE100 Simplified Technical English: short sentences, one instruction per sentence, active voice, and one meaning per word. Code, identifiers and quoted text keep their own form.
+
+Say only what the reader needs to act on. A docs page shows how to use the thing; its internals, the reasons behind it and how to migrate stay out, and a migration note goes in the changelog.
